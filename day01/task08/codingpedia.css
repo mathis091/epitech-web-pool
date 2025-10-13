@@ -27,49 +27,31 @@ header {
     grid-template-columns: 5fr 1fr;
 }
 
-@keyframes movebottom {
-    from {
+@keyframes movesquare {
+    0% {
         top: 0;
         left: 0;
         background: red;
     }
-    to {
+    25% {
         top: 300px;
         left: 0;
         background: green;
     }
-}
-
-@keyframes moveright {
-    from {
-        left: 0;
-        background: green;
-    }
-    to {
+    50% {
+        top: 300px;
         left: 300px;
         background: blue;
     }
-}
-
-@keyframes movetop {
-    from {
-        top: 300px;
-        background: blue;
-    }
-    to {
-        bottom: 0px;
+    75% {
+        top: 0;
+        left: 300px;
         background: yellow;
     }
-}
-
-@keyframes moveleft {
-    from {
-        top: 300px;
-        background: blue;
-    }
-    to {
-        bottom: 0px;
-        background: yellow;
+    100% {
+        top: 0;
+        left: 0;
+        background: red;
     }
 }
 
@@ -78,7 +60,5 @@ header {
     height: 100px;
     background: red;
     position: relative;
-    animation: movebottom 2s forwards,
-                moveright 2s forwards 2s,
-                movetop 2s forwards 6s;
+    animation: movesquare 5s 5;
 }
