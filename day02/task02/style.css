@@ -14,33 +14,33 @@ body {
     margin: 5px;
 }
 
-header{
-    background-color: #67B3DD;
-    height: 80px;
-}
-
-.first-section{
-    background-color: #9EE062;
-    height: 160px;
-}
-
 .second-section{
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-article{
-    background-color: #FEDF6B;
-    height: 160px;
-}
-
-.second-section article:nth-of-type(n+3){
+.second-section article:nth-child(n+3){
     display: none;
 }
 
-footer{
-    background-color: #FC302D;
-    height: 80px;
+.blue {
+  background-color: #67B3DD;
+  height: 80px;
+}
+
+.green {
+  background-color: #9EE062;
+  height: 160px;
+}
+
+.yellow {
+  background-color: #FEDF6B;
+  height: 160px;
+}
+
+.red {
+  background-color: #FC302D;
+  height: 80px;
 }
 }
