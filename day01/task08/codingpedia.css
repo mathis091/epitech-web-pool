@@ -15,11 +15,11 @@ body {
 }
 
 main {
-    flex: 8;
+    flex: 80%;
 }
 
 aside {
-    flex: 2;
+    flex: 20%;
 }
 
 header {
