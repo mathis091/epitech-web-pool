@@ -14,14 +14,14 @@ body {
     display: flex;
 }
 
-main {
+.content main {
     flex: 80%;
-    width: 80%;
+    /* width: 80%; */
 }
 
-aside {
+.content aside {
     flex: 20%;
-    width: 20%;
+    /* width: 20%; */
 }
 
 header {

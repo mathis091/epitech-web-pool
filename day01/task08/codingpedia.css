@@ -14,11 +14,11 @@ body {
     display: flex;
 }
 
-main {
+.content main {
     flex: 80%;
 }
 
-aside {
+.content aside {
     flex: 20%;
 }
 
