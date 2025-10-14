@@ -13,10 +13,7 @@ body {
     text-align: center;
 }
 
-}
-
 header{
-
     background-color: #67B3DD;
     flex: 1;
     min-height: 0;
@@ -45,4 +42,5 @@ article{
 footer{
     background-color: #FC302D;
     flex: 1;
+}
 }
