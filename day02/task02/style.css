@@ -1,7 +1,3 @@
-.second-section article:nth-child(n+1){
-    display: block;
-}
-
 @media (max-width: 767px) {
 
 * {
@@ -22,6 +18,10 @@ body {
     display: flex;
     flex-direction: column;
     gap: 10px;
+}
+
+.second-section article:nth-child(-n+2){
+    display: block;
 }
 
 .second-section article:nth-child(n+3){
