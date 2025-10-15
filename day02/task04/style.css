@@ -97,31 +97,31 @@ header {
 }
 
 .blue {
-  background: #67B3DD;
+  background-color: #67B3DD;
   width: 50%;
   height: 80px;
 }
 
 .green {
-  background: #9EE062;
+  background-color: #9EE062;
   width: 100%;
   height: 160px;
 }
 
 .yellow {
-  background: #FEDF6B;
+  background-color: #FEDF6B;
   width: 49%;
   height: 160px;
 }
 
 .purple {
-  background: #6B2683;
+  background-color: #6B2683;
   width: 49%;
   height: 160px;
 }
 
 .red {
-  background: #FC302D;
+  background-color: #FC302D;
   width: 100%;
   height: 80px;
 }
@@ -159,7 +159,7 @@ header {
 }
 
 .second-section article {
-  flex: 1 0 calc(50% - 10px);
+  flex: 0 0 32%;
 }
 
 .second-section article:nth-child(n+1){
@@ -167,31 +167,31 @@ header {
 }
 
 .blue {
-  background: #67B3DD;
+  background-color: #67B3DD;
   width: 50%;
   height: 80px;
 }
 
 .green {
-  background: #9EE062;
+  background-color: #9EE062;
   width: 100%;
   height: 160px;
 }
 
 .yellow {
-  background: #FEDF6B;
+  background-color: #FEDF6B;
   width: 49%;
   height: 160px;
 }
 
 .purple {
-  background: #6B2683;
+  background-color: #6B2683;
   width: 49%;
   height: 160px;
 }
 
 .red {
-  background: #FC302D;
+  background-color: #FC302D;
   width: 100%;
   height: 80px;
 }
