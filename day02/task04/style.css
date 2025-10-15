@@ -1,3 +1,7 @@
+.second-section article:nth-child(n+1){
+    display: block;
+}
+
 @media (max-width: 767px) {
 
 * {
