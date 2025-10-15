@@ -14,6 +14,10 @@ body {
     margin: 5px;
 }
 
+.header {
+  width: 50%;
+}
+
 .second-section{
     display: flex;
     flex-direction: column;
@@ -71,6 +75,7 @@ header, .first-section, .second-section, footer {
 
 header {
     justify-content: flex-start;
+    width: 50%
 }
 
 .second-section {
@@ -93,7 +98,7 @@ header {
 
 .blue {
   background: #67B3DD;
-  width: 49%;
+  width: 50%;
   height: 80px;
 }
 
@@ -144,6 +149,7 @@ header, .first-section, .second-section, footer {
 
 header {
     justify-content: flex-start;
+    width: 50%
 }
 
 .second-section {
@@ -156,13 +162,13 @@ header {
   flex: 1 0 calc(50% - 10px);
 }
 
-.second-section article:nth-child(-n+6){
+.second-section article:nth-child(n+1){
     display: block;
 }
 
 .blue {
   background: #67B3DD;
-  width: 49%;
+  width: 50%;
   height: 80px;
 }
 
@@ -191,7 +197,7 @@ header {
 }
 
 .pink {
-  background-color: #f335b6;
+  background-color: #F03DB5;
   width: 49%;
   height: 160px;
 }

@@ -14,6 +14,10 @@ body {
     margin: 5px;
 }
 
+header {
+  width: 50%;
+}
+
 .second-section{
     display: flex;
     flex-direction: column;
@@ -70,6 +74,7 @@ header, .first-section, .second-section, footer {
 
 header {
     justify-content: flex-start;
+    width: 50%;
 }
 
 .second-section {
@@ -92,7 +97,7 @@ header {
 
 .blue {
   background: #67B3DD;
-  width: 49%;
+  width: 50%;
   height: 80px;
 }
 
