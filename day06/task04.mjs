@@ -11,5 +11,5 @@ export function fizzBuzz(num) {
             result.push(i);
         }
     }
-    return result.join(',')
+    return result.join(', ')
 }
