@@ -1,5 +1,5 @@
 export function fizzBuzz(num) {
-    let result = []
+    let result = [];
     for (let i = 1; i <= num; i++) {
         if (i % 3 === 0 && i % 5 === 0) {
             result.push("FizzBuzz");
@@ -11,5 +11,5 @@ export function fizzBuzz(num) {
             result.push(i);
         }
     }
-    return result.join(', ')
+    console.log(result.join(', '));
 }
