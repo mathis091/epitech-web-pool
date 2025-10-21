@@ -1,4 +1,4 @@
-const footer = document.querySelector('footer div');
+const footer = document.querySelector('.exercice footer div');
 
 let characters = '';
 
