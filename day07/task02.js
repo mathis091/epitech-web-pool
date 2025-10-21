@@ -3,7 +3,7 @@ const footer = document.querySelector('footer div');
 footer.addEventListener("click", function() {
     let name = "";
     while (name === '') {
-        name = prompt("Enter your name:");
+        name = prompt("What's your name?");
     } if (name === null) {
         return;
     }
