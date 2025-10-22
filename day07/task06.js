@@ -1,48 +1,61 @@
-const canvas = document.querySelector('.exercice footer canvas');
-const coordDisplay = document.querySelectorAll('.exercice footer div')[1];
-const container = document.querySelectorAll('.exercice footer div')[0];
+const canvas = document.querySelector('footer div canvas');
+const contain = document.querySelectorAll('footer div');
+const container = contain[0];
+const coordinatesDiv = document.querySelector('footer div:nth-of-type(2)');
+
+canvas.style.margin = "0px";
 
 let isDragging = false;
-let offsetX = 0;
-let offsetY = 0;
+let offsetX, offsetY;
+
+const ctx = canvas.getContext('2d');
+
+canvas.width = 50;
+canvas.height = 50;
+
+ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+canvas.style.position = 'absolute';
+canvas.style.left = '0px';
+canvas.style.top = '0px';
 
 container.style.position = 'relative';
-canvas.style.position = 'absolute';
-canvas.style.cursor = 'move';
 
-function updateCoordinates() {
-    const posX = parseInt(canvas.style.left) || 0;
-    const posY = parseInt(canvas.style.top) || 0;
-    coordDisplay.textContent = `New coordinates => {x:${posX}, y:${posY}}`;
-}
-
-canvas.addEventListener('mousedown', function(event) {
+canvas.addEventListener('mousedown', function (e) {
     isDragging = true;
-    offsetX = event.offsetX;
-    offsetY = event.offsetY;
+    offsetX = e.clientX - (parseInt(canvas.style.left) || 0);
+    offsetY = e.clientY - (parseInt(canvas.style.top) || 0);
+    e.preventDefault();
 });
 
-document.addEventListener('mousemove', function(event) {
-    if (isDragging) {
-        const rect = container.getBoundingClientRect();
-        
-        let x = event.clientX - rect.left - offsetX;
-        let y = event.clientY - rect.top - offsetY;
-        
-        x = Math.max(0, Math.min(rect.width - canvas.offsetWidth, x));
-        y = Math.max(0, Math.min(rect.height - canvas.offsetHeight, y));
-        
-        canvas.style.left = x + 'px';
-        canvas.style.top = y + 'px';
-        
-        updateCoordinates();
-    }
+canvas.addEventListener('mousemove', function (e) {
+    if (!isDragging) return;
+
+    let newX = e.clientX - offsetX;
+    let newY = e.clientY - offsetY;
+ 
+    const containerWidth = container.offsetWidth || 300;
+    const containerHeight = container.offsetHeight || 300;
+
+    if (newX < 0) newX = 0;
+    if (newY < 0) newY = 0;
+    if (newX + canvas.offsetWidth > containerWidth) newX = containerWidth - canvas.offsetWidth;
+    if (newY + canvas.offsetHeight > containerHeight) newY = containerHeight - canvas.offsetHeight;
+
+    canvas.style.left = newX + 'px';
+    canvas.style.top = newY + 'px';
+
+    updateCoordinates();
 });
 
-document.addEventListener('mouseup', function() {
+canvas.addEventListener('mouseup', function () {
     isDragging = false;
 });
 
-canvas.style.left = '0px';
-canvas.style.top = '0px';
+function updateCoordinates() {
+    const x = parseInt(canvas.style.left) || 0;
+    const y = parseInt(canvas.style.top) || 0;
+    coordinatesDiv.textContent = `New coordinates => {x:${Math.round(x)}, y:${Math.round(y)}}`;
+}
+
 updateCoordinates();
