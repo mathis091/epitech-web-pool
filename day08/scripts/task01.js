@@ -19,7 +19,7 @@ async function storeAndDisplayImage() {
     }
 
     const storedImage = localStorage.getItem('task01_img');
-    whiteBox.innerHTML = `<img src="${storedImage}" style="max-width: 100%;" />`;
+    whiteBox.innerHTML = `<img src="${storedImage}" style="max-width: 100%;"/>`;
 };
 
 storeAndDisplayImage();
