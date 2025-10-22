@@ -1,5 +1,6 @@
 const canvas = document.querySelector('canvas');
 const ctx = canvas.getContext('2d');
+const audio = document.querySelector("audio");
 
 ctx.strokeStyle = 'white';
 ctx.fillStyle = 'white';
@@ -14,7 +15,7 @@ ctx.closePath();
 ctx.stroke();
 ctx.fill();
 
-const audio = new Audio("https://universal-soundbank.com/sounds/13631.mp3");
+audio.src = 'https://universal-soundbank.com/sounds/13631.mp3';
 const buttons = document.querySelectorAll('button');
 const pause = buttons[0];
 const stop = buttons[1];
