@@ -8,7 +8,6 @@ function getCookie(name) {
   const cookies = document.cookie.split("; ");
   for (let c of cookies) {
     const [key, val] = c.split("=");
-    console.log(key, val);
     if (key === name) return val;
   }
   return null;
