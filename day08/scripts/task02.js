@@ -24,4 +24,4 @@ whiteBox.addEventListener('mouseleave', () => {
 
 img.addEventListener('click', function(){
     localStorage.removeItem('task01_img');
-})
+});
