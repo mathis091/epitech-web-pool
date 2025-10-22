@@ -1,12 +1,15 @@
-const input = document.getElementById('listItem');
-const button = document.querySelector('button');
+const paragraphs = document.querySelectorAll("p");
 
-button.addEventListener('click', function(){
-    const text = input.value.trim();
-    if (text !== '') {
-        const newDiv = document.createElement('div');
-        newDiv.textContent = text;
-        input.insertAdjacentElement("afterend", newDiv);
-        input.value = '';
-    }
-})
+for (let p of paragraphs) {
+    p.addEventListener("mouseover", function(){
+        p.classList.add("blue");
+    });
+
+    p.addEventListener("mouseout", function(){
+        p.classList.remove("blue");
+    });
+
+    p.addEventListener("click", function(){
+        p.classList.toggle("highlighted");
+    })
+}
