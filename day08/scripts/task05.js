@@ -1,9 +1,14 @@
-fileInput = document.querySelector('input[type="file"]');
-submitButton = document.querySelector('#submit-btn');
-contentDisplay = document.querySelector('.content_display');
+const fileInput = document.querySelector('input[type="file"]');
+const submitButton = document.querySelector('#submit-btn');
+const contentDisplay = document.querySelector('.content_display');
 
 function checkFile(file) {
     return new Promise((resolve, reject) => {
+        if (!file) {
+            reject('Aucun fichier sélectionné');
+            return;
+        }
+        
         const fileType = file.type;
         const fileName = file.name;
 
@@ -13,7 +18,7 @@ function checkFile(file) {
             reject('fichier non pris en charge');
         }
     });
-};
+}
 
 function displayFileContent(file) {
     const reader = new FileReader();
@@ -21,7 +26,7 @@ function displayFileContent(file) {
         contentDisplay.innerHTML = `<pre>${reader.result}</pre>`;
     };
     reader.readAsText(file);
-};
+}
 
 submitButton.addEventListener('click', async function(event) {
     event.preventDefault();
