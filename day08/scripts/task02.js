@@ -8,7 +8,7 @@ const img = document.querySelector('img');
 let IntervalId;
 let scale = 1;
 
-whiteBox.addEventListener('mouseenter', () => {
+img.addEventListener('mouseenter', () => {
     clearInterval(IntervalId);
     IntervalId = setInterval(() => {
         scale *= 0.95;
@@ -16,7 +16,7 @@ whiteBox.addEventListener('mouseenter', () => {
     }, 1000);
 });
 
-whiteBox.addEventListener('mouseleave', () => {
+img.addEventListener('mouseleave', () => {
     clearInterval(IntervalId);
     scale = 1;
     img.style.transform = `scale(1)`;
