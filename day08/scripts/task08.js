@@ -1,4 +1,4 @@
-const footer = document.querySelector('footer div')
+const footer = document.querySelector('footer div');
 
 const dateInput = document.createElement('input');
 dateInput.type = 'date';
@@ -15,4 +15,4 @@ function displayFormattedDate(dateStr) {
 
 dateInput.addEventListener('change', () => {
     displayFormattedDate(dateInput.value);
-})
+});

@@ -1,4 +1,4 @@
-const dropZone = document.querySelector('.drag_drop')
+const dropZone = document.querySelector('.drag_drop');
 
 dropZone.addEventListener('dragover', (e) => {
     e.preventDefault();
