@@ -1,3 +1,4 @@
 SELECT title
 FROM movies
-WHERE genre_id=8 OR genre_id=13;
+INNER JOIN genres ON movies.genre_id = genres.id
+WHERE genres.name = 'action' OR genres.name = 'romance';              
