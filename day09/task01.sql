@@ -1,3 +1,3 @@
 SELECT title, summary 
 FROM movies 
-ORDER BY title ASC
+ORDER BY title ASC;
