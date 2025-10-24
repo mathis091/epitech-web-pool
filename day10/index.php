@@ -1,4 +1,7 @@
 <?php
-require("task01.php");
-discover_type(21, "Maria", 3.53, false);
+require("task04.php");
+var_dump(calc("*", 7, 6));
+var_dump(calc("/", 4, 3));
+var_dump(calc("+/", 4, 2));
+var_dump(calc("/", 4, 0));
 ?>
