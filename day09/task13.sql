@@ -15,4 +15,5 @@ SELECT
     END AS "month of birth"
 
 FROM profiles
-WHERE id in (select profile_id from member where id >= 42 and id <= 84);
+INNER JOIN member ON member.profile_id = profiles.id
+LIMIT 43 OFFSET 41;
