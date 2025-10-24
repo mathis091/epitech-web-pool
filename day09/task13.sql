@@ -15,4 +15,4 @@ SELECT
     END AS "month of birth"
 
 FROM profiles
-WHERE id BETWEEN 42 AND 84;
+WHERE id in (select profile_id from member where id >= 42 and id <= 84);
