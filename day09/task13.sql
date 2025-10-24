@@ -15,4 +15,4 @@ SELECT
     END AS "month of birth"
 
 FROM profiles
-LIMIT 43 OFFSET 41;
+WHERE id BETWEEN 42 AND 84;
