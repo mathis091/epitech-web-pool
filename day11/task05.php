@@ -1,22 +1,31 @@
 <?php
 
 function form_is_submitted() {
-
+    return !empty($_POST);
 }
 
 function whoami() {
     $name = $_POST['name'] ?? null;
     $age = $_POST['age'] ?? null;
+    $curriculum = $_POST['curriculum'] ?? null;
 
     $valid_age = is_numeric($age) && $age >= 0;
 
     if ($name && $valid_age) {
-        echo "Hi, my name is $name and I'm $age years old.";
+        $output = "Hi, my name is $name and I'm $age years old.";
     } elseif (!$name && $valid_age) {
-        echo "Hi, I have no name and I'm $age years old.";
+        $output = "Hi, I have no name and I'm $age years old.";
     } elseif ($name && !$valid_age) {
-        echo "Hi, my name is $name.";
+        $output = "Hi, my name is $name.";
     } else {
-        echo "Hi, I have no name.";
+        $output = "Hi, I have no name.";
     }
+
+    if (!empty($_POST['curriculum'])) {
+        $output .= " I'm a student of $curriculum.";
+    }
+
+    echo $output;
+
+
 }
