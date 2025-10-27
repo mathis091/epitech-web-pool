@@ -1,7 +1,7 @@
 <?php
 
 function form_is_submitted() {
-    return !empty($_POST);
+    return isset($_POST['submit']);
 }
 
 function whoami() {
