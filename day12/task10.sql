@@ -1,2 +1,2 @@
-SELECT SUM(DISTINCT prod_year) AS 'Sum prod\_year'
-from movies;
+SELECT SUM(DISTINCT prod_year) AS 'Sum prod_year'
+FROM movies;

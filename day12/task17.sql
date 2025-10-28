@@ -1,5 +1,5 @@
 UPDATE movies
-SET producer_id (
+SET producer_id = (
     SELECT producers.id
     FROM producers
     LEFT JOIN movies ON producers.id = movies.producer_id
