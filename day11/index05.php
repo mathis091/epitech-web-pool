@@ -27,10 +27,10 @@
             <label for="curriculum">Curriculum</label>
             <select name="curriculum" id="curriculum">
                 <option value="">-- Please choose an option --</option>
-                <option value="PGE">PGE (Programme Grande École)</option>
-                <option value="MSC Pro">MSc Pro</option>
-                <option value="Coding Academy">Coding Academy</option>
-                <option value="Web@cademie">Web@cademie</option>
+                <option value="pge">PGE (Programme Grande Ecole)</option>
+                <option value="msc">MSc Pro</option>
+                <option value="coding">Coding Academy</option>
+                <option value="wac">Web@cademie</option>
             </select>
         </div>
         <div>

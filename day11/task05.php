@@ -9,6 +9,15 @@ function whoami() {
     $age = $_POST['age'] ?? null;
     $curriculum = $_POST['curriculum'] ?? null;
 
+    $curriculum_labels = [
+        'pge' => 'PGE (Programme Grande Ecole)',
+        'msc' => 'MSc Pro',
+        'coding' => 'Coding Academy',
+        'wac' => 'Web@cademie'
+    ];
+
+    $curriculum = $curriculum_labels[$curriculum] ?? null;
+
     $valid_age = is_numeric($age) && $age >= 0;
 
     if ($name && $valid_age) {
