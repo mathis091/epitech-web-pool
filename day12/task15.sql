@@ -1,0 +1,2 @@
+UPDATE profiles
+SET email = REPLACE(email, 'machin.com', 'epitech.eu')
