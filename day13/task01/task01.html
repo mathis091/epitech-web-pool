@@ -8,7 +8,6 @@
 </head>
 <body class="p-4">
 
-<div id="alerts"></div>
 <input type="text" id="nameInput" class="form-control w-25 d-inline" placeholder="Enter your name">
 <button class="btn btn-primary" id="sendBtn">Submit</button>
 
@@ -22,19 +21,10 @@ document.getElementById('sendBtn').addEventListener('click', async () => {
         const response = await fetch(`task01.php?name=${encodeURIComponent(name)}`);
         const data = await response.json();
 
-        document.getElementById('alerts').innerHTML = `
-            <div class="alert alert-success alert-dismissible fade show" role="alert">
-                ${data.name}
-                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-            </div>
-        `;
+        alert("Name returned: " + data.name);
+
     } catch (e) {
-        document.getElementById('alerts').innerHTML = `
-            <div class="alert alert-danger alert-dismissible fade show" role="alert">
-                An error occured
-                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-            </div>
-        `;
+        alert("An error occured");
     }
 });
 </script>
