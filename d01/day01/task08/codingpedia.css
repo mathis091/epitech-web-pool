@@ -1,0 +1,64 @@
+body {
+    background-color: grey;
+}
+
+.box {
+    border: 2px solid black;
+    margin: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    background-color: white;
+}
+
+.content {
+    display: flex;
+}
+
+.content main {
+    flex: 80%;
+}
+
+.content aside {
+    flex: 20%;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+}
+
+@keyframes movesquare {
+    0% {
+        top: 0;
+        left: 0;
+        background: red;
+    }
+    25% {
+        top: 300px;
+        left: 0;
+        background: green;
+    }
+    50% {
+        top: 300px;
+        left: 300px;
+        background: blue;
+    }
+    75% {
+        top: 0;
+        left: 300px;
+        background: yellow;
+    }
+    100% {
+        top: 0;
+        left: 0;
+        background: red;
+    }
+}
+
+.moving_square {
+    width: 100px;
+    height: 100px;
+    background: red;
+    position: relative;
+    animation: movesquare 5s 5;
+}

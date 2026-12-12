@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodingPedia</title>
+    <link rel="stylesheet" href="codingpedia.css">
+</head>
+<body>
+    <header class="box">
+        <h1>Welcome to CodingPedia!</h1>
+        <nav class="box">
+            <ul>
+                <li><a href="index.html">Index</a></li>
+                <li><a href="php.html">PHP</a></li>
+                <li><a href="sql.html">SQL</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+    <main class="box">
+        <form action="#">
+            <label for="firstname">First name:</label>
+            <input type="text" id="firstname" name="firstname" required>
+
+            <label for="lastname">Last name:</label>
+            <input type="text" id="lastname" name="lastname" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="3" max="99">
+            <br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" maxlength="10" minlength="10">
+            <br><br>
+
+            <label>Sex:</label>
+            <input type="radio" id="male" name="sex" value="male" checked>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="sex" value="female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <label for="haircolor">Hair color:</label>
+            <input type="color" id="haircolor" name="haircolor">
+            <br><br>
+
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" required>
+            <br><br>
+
+            <label for="technology">Technology:</label>
+            <select name="technology" id="technology">
+                <option value="php">PHP</option>
+                <option value="sql">SQL</option>
+            </select>
+            <br><br>
+
+            <label for="question">Question:</label>
+            <textarea name="question" id="question" required></textarea>
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p>CodingPedia is a collective encyclopedia project on the Internet aiming to be universal and multi-lingual which functions as a wiki.<br>
+        CodingPedia has for goal to offer freely reusable objective and verifiable content that anyone can modify and improve.</p>
+    </main>
+    
+    <aside class="box">
+        <p>Hello my name is Mathis, i am 18 years old.</p>
+    </aside>
+    </div>
+
+    <footer class="box">
+        <address>
+            MONNIN Mathis, 3 Rue Jean Moulin, +33646353727
+        </address>
+    </footer>
+</body>
+</html>
