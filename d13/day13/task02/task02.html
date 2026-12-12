@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task02</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body class="p-4">
+
+<div id="alerts"></div>
+
+<form id="emailForm">
+    <input type="text" id="emailInput" class="form-control" placeholder="Enter your email">
+    <button type="submit" class="btn btn-primary" id="sendBtn">Submit</button>
+</form>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.getElementById('emailForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const email = document.getElementById('emailInput').value;
+    const formData = new FormData();
+    formData.append("email", email);
+
+    try {
+        const res = await fetch("task02.php", {
+            method: "POST",
+            body: formData
+        });
+
+        if (!res.ok) {
+            alert("Invalid email address");
+            return;
+        }
+
+        const data = await res.json();
+        alert("Valid email: " + data.email);
+
+    } catch {
+        alert("Error occured");
+    }
+});
+
+
+</script>
+
+</body>
+</html>
